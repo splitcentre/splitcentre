@@ -38,9 +38,9 @@ No Certificate Yet...
 
 ### 📈 My Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=splitcentre&show_icons=true&theme=radical)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=splitcentre&theme=radical)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=splitcentre&layout=compact&theme=radical)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=splitcentre&theme=radical)
 
 ### 🌐 You can Follow me on
 [Instagram](https://www.instagram.com/raihanap1856/)  
